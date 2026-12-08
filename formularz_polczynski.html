@@ -5,8 +5,110 @@
              <meta charset="utf-8"> 
              <title>Formularz Połczyński</title> 
      </head> 
-    <body> 
- Tutaj bedzie formularz<br>
-<A HREF="index.html"> wróć </A>
-    </body> 
-  </html> 
+    <body bgcolor="#87CEFA">
+<center><h1>KONFIGURATOR SAMOCHODU MARKI KIA</h1></center>
+
+
+<form enctype="text/plain" action="mailto:julpolc70@gmail.com" subject="formularz_dane" method="Post">
+<TABLE width="100%">
+     
+
+<TR>
+<TD width="33%" valign="top">
+<b>1. Wybierz model:</b><br><br>
+<select name="model" size="3">
+<option value="sportage">SPORTAGE</option>
+<option value="niro">NIRO</option>
+ <option value="picanto">PICANTO</option>
+<option value="sorento">SORENTO</option>
+<option value="seltos">SELTOS</option>
+<option value="xceed">XCEED</option>
+<option value="ceed">CEED</option>
+<option  value="rio">RIO</option>
+<option value="stonic">STONIC</option>
+<option value="stinger">STINGER</option>
+<option value="k4">K4</option>
+     
+<option value="ev2">EV2</option>
+<option value="ev3">EV3 </option>
+<option value="ev4">EV4</option>
+<option value="ev5">EV5</option>
+<option value="ev6">EV6</option>
+<option value="ev9">EV9</option>
+<option value="pv5">PV5</option>
+</select>
+<br><br>
+<b>2. Wybierz wersję:</b><br><br>
+<input type="radio" name="wersja" value="black"> Black edition <br>
+<input type="radio" name="wersja" value="gt"> GT Line <br>
+<input type="radio" name="wersja" value="business"> Business Line <br>
+<input type="radio" name="wersja" value="l"> L<br>
+<input type="radio" name="wersja" value="m"> M <br>
+<br>
+
+<b>3. Wybierz silnik:</b><br><br>
+<select name="silnik">
+
+<option value="manual">1,6 T-GDI 6MT 2WD 150km, skrzynia manualna </option>
+<option value="automat">1,6 T-GDI 7DCT 2WD 150km, skrzynia automatyczna</option>
+<option value="hybryda">1,6 GDI Hybrid 6DCT 141km</option>
+     
+</select>
+</TD>
+<TD width="33%" valign="top">
+
+     
+<b>4. Rodzaj napędu: </b><br><br>
+<input name="naped" size="25">
+<br> <br>
+
+<b>5. Wybierz kolor:</b><br><br>
+<input type="checkbox" name="kolor" value="bialy"> Biały <br>
+<input type="checkbox" name="kolor" value="czarny"> Czarny <br>
+<input type="checkbox" name="kolor" value="srebrny"> Srebrny <br> 
+<input type="checkbox" name="kolor" value="czerwony"> Czerwony<br>
+<input type="checkbox" name="kolor" value="zielony"> Zielony<br>
+<input type="checkbox" name="kolor" value="niebieski"> Niebieski<br> 
+<input type="checkbox" name="kolor" value="grafitowy"> Grafitowy<br> 
+<input type="checkbox" name="kolor" value="granatowy"> Granatowy<br> 
+<input type="checkbox" name="kolor" value="bordowy"> Bordowy<br> 
+  
+</TD> 
+<TD width="33%" valign="top">
+<b>6. Wnętrze i tapicerka:</b><br><br>
+<input type="checkbox" name="wnetrze " value="materialowa"> Tapicerka materiałowa<br>
+<input type="checkbox" name="wnetrze " value="ekologiczna"> Skóra ekologiczna<br>
+<input type="checkbox" name="wnetrze " value="naturalna"> Skóra naturalna<br>
+<input type="checkbox" name="wnetrze " value="czarna"> Czarna<br>
+<input type="checkbox" name="wnetrze  " value="szara"> Szara<br>
+<input type="checkbox" name="wnetrze " value="jasna"> Jasna <br> 
+
+<br>
+<b>7. Akcesoria:</b><br><br>
+<textarea name="akcesoria" rows="5" cols="30"> </textarea>
+<br><br>
+<b>8. Hasło do konta KIA CONNECT:</b><br><br>
+<input type="password" name="haslo" size="25">
+<br><br>
+
+<b>9. Dodatkowe opcje: </b><br><br>
+     
+<input type="button" value="oblicz ratę leasingu" onclick="alert('Brak dostępu')">
+<br><br>
+<input type="button" value="pobierz katalog PDF" onclick="alert('Brak dostępu')">
+</TD>
+</TR>
+
+<TR height="100">
+<TD colspan="3">
+<center>
+<input type="submit" value="Wyślij">  <input type="reset" value="Wyczyść">
+</center>
+</TD>
+</TR>
+</TABLE>
+</form>
+
+</body>
+</html>
+
